@@ -1,0 +1,20 @@
+{
+  "name": "marco_dvcs",
+  "package": "marco-dvcs",
+  "version": "1.0.0",
+  "title": "مكتبة marco_dvcs — مكتبة marco للغة APL للغة APL",
+  "description": "مكتبة marco للغة APL. كلمات عربية للغة APL تلف حزمة marco.",
+  "entry": "marco_dvcs_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "marco-dvcs"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "marco_dvcs"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-marco_dvcs"
+}
